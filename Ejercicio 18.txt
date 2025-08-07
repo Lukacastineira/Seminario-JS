@@ -1,0 +1,43 @@
+ HTML 
+
+<html lang="es">
+Indica que el contenido de la página está en español.
+
+
+<meta charset="UTF-8">
+Permite que los caracteres especiales del idioma español (como tildes y ñ) se vean correctamente.
+
+<title>
+Define el título de la pestaña del navegador.
+
+<body id="body">
+Es el cuerpo visible de la página. Tiene un id que permite modificar su fondo desde JavaScript.
+
+<select id="colorSelect">
+Muestra un menú desplegable. Tiene un id para que pueda ser accedido desde JavaScript.
+
+Dentro de él hay opciones (<option>) con diferentes colores.
+
+La opción "blanco" está marcada como seleccionada por defecto (selected).
+
+<button onclick="cambiarColor()">Cambiar</button>
+Es un botón que ejecuta la función cambiarColor() cuando se hace clic.
+
+<script src="ejercicio18.js"></script>
+Incluye el archivo JavaScript donde está la lógica de cambio de color.
+
+JavaScript: 
+function cambiarColor() { ... }
+Define una función llamada cambiarColor, que se ejecuta al hacer clic en el botón.
+
+document.getElementById("colorSelect").value;
+Obtiene el color que eligió el usuario en el menú desplegable.
+
+document.getElementById("body").style.backgroundColor = colorSeleccionado;
+Cambia el color de fondo del body al color seleccionado por el usuario.
+
+window.onload = function() { ... }
+Esta función se ejecuta automáticamente cuando la página termina de cargar.
+
+document.getElementById("body").style.backgroundColor = "white";
+Establece el fondo blanco como valor inicial, para que no quede otro color guardado si se recarga la página.

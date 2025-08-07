@@ -1,0 +1,281 @@
+[
+  {
+    "texto": "¿Qué año marcó el inicio de la Segunda Guerra Mundial?",
+    "opciones": [
+      { "texto": "1939", "correcta": true },
+      { "texto": "1914", "correcta": false },
+      { "texto": "1945", "correcta": false },
+      { "texto": "1929", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Qué elemento tiene el símbolo 'Fe'?",
+    "opciones": [
+      { "texto": "Fósforo", "correcta": false },
+      { "texto": "Hierro", "correcta": true },
+      { "texto": "Flúor", "correcta": false },
+      { "texto": "Francio", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el planeta más grande del sistema solar?",
+    "opciones": [
+      { "texto": "Saturno", "correcta": false },
+      { "texto": "Neptuno", "correcta": false },
+      { "texto": "Marte", "correcta": false },
+      { "texto": "Júpiter", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿Cuál es la fórmula química del agua?",
+    "opciones": [
+      { "texto": "NaCl", "correcta": false },
+      { "texto": "CO2", "correcta": false },
+      { "texto": "O2", "correcta": false },
+      { "texto": "H2O", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿En qué año llegó Cristóbal Colón a América?",
+    "opciones": [
+      { "texto": "1492", "correcta": true },
+      { "texto": "1500", "correcta": false },
+      { "texto": "1485", "correcta": false },
+      { "texto": "1510", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Quién escribió 'Romeo y Julieta'?",
+    "opciones": [
+      { "texto": "Miguel de Cervantes", "correcta": false },
+      { "texto": "Charles Dickens", "correcta": false },
+      { "texto": "William Shakespeare", "correcta": true },
+      { "texto": "Jane Austen", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Qué planeta tiene un sistema de anillos muy visible?",
+    "opciones": [
+      { "texto": "Júpiter", "correcta": false },
+      { "texto": "Saturno", "correcta": true },
+      { "texto": "Urano", "correcta": false },
+      { "texto": "Neptuno", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el río más largo del mundo?",
+    "opciones": [
+      { "texto": "Amazonas", "correcta": true },
+      { "texto": "Nilo", "correcta": false },
+      { "texto": "Yangtsé", "correcta": false },
+      { "texto": "Misisipi", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el resultado de (12 ÷ 3) x (5 - 2)?",
+    "opciones": [
+      { "texto": "9", "correcta": false },
+      { "texto": "6", "correcta": false },
+      { "texto": "15", "correcta": false },
+      { "texto": "12", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el valor de pi (π) aproximado?",
+    "opciones": [
+      { "texto": "3.421", "correcta": false },
+      { "texto": "3.142", "correcta": true },
+      { "texto": "3.124", "correcta": false },
+      { "texto": "3.415", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿En qué año se declaró la Independencia de Argentina?",
+    "opciones": [
+      { "texto": "1806", "correcta": false },
+      { "texto": "1820", "correcta": false },
+      { "texto": "1810", "correcta": false },
+      { "texto": "1816", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿Cuál es la capital de Japón?",
+    "opciones": [
+      { "texto": "Nagoya", "correcta": false },
+      { "texto": "Tokio", "correcta": true },
+      { "texto": "Kioto", "correcta": false },
+      { "texto": "Osaka", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es la capital de Canadá?",
+    "opciones": [
+      { "texto": "Montreal", "correcta": false },
+      { "texto": "Ottawa", "correcta": true },
+      { "texto": "Toronto", "correcta": false },
+      { "texto": "Vancouver", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Qué órgano del cuerpo humano produce insulina?",
+    "opciones": [
+      { "texto": "Riñón", "correcta": false },
+      { "texto": "Hígado", "correcta": false },
+      { "texto": "Páncreas", "correcta": true },
+      { "texto": "Corazón", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es la capital de Australia?",
+    "opciones": [
+      { "texto": "Sídney", "correcta": false },
+      { "texto": "Melbourne", "correcta": false },
+      { "texto": "Canberra", "correcta": true },
+      { "texto": "Brisbane", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el símbolo químico del oro?",
+    "opciones": [
+      { "texto": "Pb", "correcta": false },
+      { "texto": "Fe", "correcta": false },
+      { "texto": "Au", "correcta": true },
+      { "texto": "Ag", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿En qué continente se encuentra Egipto?",
+    "opciones": [
+      { "texto": "Europa", "correcta": false },
+      { "texto": "África", "correcta": true },
+      { "texto": "Asia", "correcta": false },
+      { "texto": "América", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es la moneda oficial de Japón?",
+    "opciones": [
+      { "texto": "Euro", "correcta": false },
+      { "texto": "Won", "correcta": false },
+      { "texto": "Dólar", "correcta": false },
+      { "texto": "Yen", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el país más poblado del mundo?",
+    "opciones": [
+      { "texto": "India", "correcta": false },
+      { "texto": "China", "correcta": true },
+      { "texto": "Estados Unidos", "correcta": false },
+      { "texto": "Indonesia", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el número romano que representa al 50?",
+    "opciones": [
+      { "texto": "X", "correcta": false },
+      { "texto": "L", "correcta": true },
+      { "texto": "C", "correcta": false },
+      { "texto": "D", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Qué planeta es conocido como el 'planeta rojo'?",
+    "opciones": [
+      { "texto": "Júpiter", "correcta": false },
+      { "texto": "Saturno", "correcta": false },
+      { "texto": "Venus", "correcta": false },
+      { "texto": "Marte", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿Qué gas necesitan las plantas para la fotosíntesis?",
+    "opciones": [
+      { "texto": "Oxígeno", "correcta": false },
+      { "texto": "Nitrógeno", "correcta": false },
+      { "texto": "Dióxido de carbono", "correcta": true },
+      { "texto": "Helio", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuántos meses del año tienen 28 días?",
+    "opciones": [
+      { "texto": "Febrero solamente", "correcta": false },
+      { "texto": "2", "correcta": false },
+      { "texto": "Todos", "correcta": true },
+      { "texto": "1", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Qué tipo de célula no tiene núcleo?",
+    "opciones": [
+      { "texto": "Animal", "correcta": false },
+      { "texto": "Eucariota", "correcta": false },
+      { "texto": "Procariota", "correcta": true },
+      { "texto": "Vegetal", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿En qué año terminó la Segunda Guerra Mundial?",
+    "opciones": [
+      { "texto": "1939", "correcta": false },
+      { "texto": "1963", "correcta": false },
+      { "texto": "1918", "correcta": false },
+      { "texto": "1945", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿Qué cordillera recorre gran parte del oeste de América del Sur?",
+    "opciones": [
+      { "texto": "Los Alpes", "correcta": false },
+      { "texto": "Las Rocosas", "correcta": false },
+      { "texto": "El Himalaya", "correcta": false },
+      { "texto": "Los Andes", "correcta": true }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el valor de x en la ecuación 2x - 4 = 10?",
+    "opciones": [
+      { "texto": "14", "correcta": false },
+      { "texto": "3", "correcta": false },
+      { "texto": "7", "correcta": true },
+      { "texto": "6", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el elemento más abundante en el universo?",
+    "opciones": [
+      { "texto": "Hidrógeno", "correcta": true },
+      { "texto": "Oxígeno", "correcta": false },
+      { "texto": "Carbono", "correcta": false },
+      { "texto": "Helio", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿En qué continente se encuentra el desierto del Sahara?",
+    "opciones": [
+      { "texto": "Asia", "correcta": false },
+      { "texto": "África", "correcta": true },
+      { "texto": "América", "correcta": false },
+      { "texto": "Oceanía", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es la capital de Francia?",
+    "opciones": [
+      { "texto": "París", "correcta": true },
+      { "texto": "Marsella", "correcta": false },
+      { "texto": "Lyon", "correcta": false },
+      { "texto": "Niza", "correcta": false }
+    ]
+  },
+  {
+    "texto": "¿Cuál es el idioma más hablado en el mundo por número de hablantes nativos?",
+    "opciones": [
+      { "texto": "Inglés", "correcta": false },
+      { "texto": "Mandarín", "correcta": true },
+      { "texto": "Español", "correcta": false },
+      { "texto": "Hindi", "correcta": false }
+    ]
+  }
+]

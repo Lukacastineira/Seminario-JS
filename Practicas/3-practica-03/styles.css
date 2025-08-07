@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  background-color: #2c2a49;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  color:#454ad3;
+}
+
+#personajes-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color:#929ee3;
+}
+
+
+
+#detalle-personaje {
+  font-size: 1.1rem ;
+  background-color: #382A87;
+  color:#ffffff;
+  padding: 1rem;
+  border-radius: 5px;
+  max-width: 450px;
+}
+
+
+

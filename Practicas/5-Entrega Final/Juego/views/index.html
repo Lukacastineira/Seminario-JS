@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/> <!--por si se usa en celurares-->
+  <title>Juego de Tablero Multijugador</title>
+  <link rel="stylesheet" href="../public/css/styles.css" />
+
+
+  <!-- Icono Juego -->
+  <!-- Favicon general -->
+  <link rel="icon" href="../public/imagenes/favicon_io/favicon.ico" type="image/x-icon">
+
+  <!-- PNGs comunes -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../public/imagenes/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../public/imagenes/favicon_io/favicon-16x16.png">
+
+  <!-- Apple -->
+  <link rel="apple-touch-icon" href="../public/imagenes/favicon_io/apple-touch-icon.png">
+
+  <!-- Android -->
+  <link rel="icon" type="image/png" sizes="192x192" href="../public/imagenes/favicon_io/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="../public/imagenes/favicon_io/android-chrome-512x512.png">
+
+  <link rel="manifest" href="../public/imagenes/favicon_io/site.webmanifest">
+
+
+</head>
+
+<body>
+  <h1>Preguntas y Respuestas</h1>
+
+  <div id="registro-container">
+    <h2>Registro</h2>
+    <input type="text" id="nombreJugador" placeholder="Tu Nombre" maxlength="10"/>
+    <select id="colorJugador">
+      <option value="">Elige un Color</option>
+      <option value="red">Rojo</option>
+      <option value="blue">Azul</option>
+      <option value="green">Verde</option>
+      <option value="yellow">Amarillo</option>
+      <option value="purple">Morado</option>
+      <option value="orange">Naranja</option>
+    </select>
+    <button id="btnRegistrar">Unirse al Juego</button>
+  </div>
+
+  <div id="juego" style="display: none;"> <div>
+      <div class="casilla" id="entrada">INICIO</div>
+      <div id="tablero">
+        </div>
+      <div class="casilla" id="salida">FIN DEL JUEGO</div>
+    </div>
+
+    <div id="panel-lateral">
+      <div id="info-juego">
+        <div>Turno: <span id="jugadorActual">Esperando...</span></div>
+        <button id="tirarDado">Tirar Dado</button>
+          <h4>Jugadores:</h4>
+          <ul id="listaJugadores"></ul>
+        </div>
+      </div>
+
+      <div id="pregunta" style="display: none;">
+        <h3>Pregunta</h3>
+        <p id="textoPregunta"></p>
+
+        <div id="opciones"></div>
+
+        <div class="acciones">
+          <button id="responder" class="verde">Responder</button>
+          <button id="cancelar" class="rojo">Cancelar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div> <!-- Uso tast Alertas no tan intrusivas-->
+  <script src="/socket.io/socket.io.js"></script> 
+  <script src="../public/scripts.js"></script>
+</body>
+</html>

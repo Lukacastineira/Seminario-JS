@@ -1,0 +1,44 @@
+Mejora en la Selección y Visualización de Imágenes:  
+
+Este nuevo ejercicio permite al usuario seleccionar fácilmente una imagen haciendo clic en un botón.
+
+
+Html: 
+
+Un título (<h2>) que indica al usuario lo que debe hacer.
+
+Tres botones (<button>) para seleccionar la imagen a mostrar:
+
+Cada botón llama a la función mostrarImagen(id) pasando un número (1, 2 o 3).
+
+Tres imágenes ocultas por defecto, cada una con un ID único: imagen-1, imagen-2, imagen-3.
+
+JavaScript: (mostrarImagen(imagenId))
+Oculta todas las imágenes:
+
+Se accede a cada imagen por su ID y se le aplica display: none.
+
+Muestra la imagen seleccionada:
+
+Se construye dinámicamente el ID con imagen- + imagenId.
+
+Luego se le aplica display: block solo a esa imagen.
+
+tip: display: none
+
+	Oculta completamente el elemento.
+
+	El navegador no lo muestra y además no ocupa espacio en la 	página.
+
+	Es como si el elemento no existiera visualmente.
+
+
+display: block
+
+	Muestra el elemento.
+
+	Ocupa todo el ancho disponible como un bloque (por ejemplo, 	como lo hace un <div> o <p>).
+
+	En este caso, se usa para volver a hacer visible una imagen.
+
+UTF8: soporta muchos caracteres especiales, emojis y mas. 

@@ -1,0 +1,110 @@
+[
+
+
+    {
+        "id" : 1,
+        "type" : "automovil",
+        "brand" : "Toyota Corolla",
+        "distance" : 25000,
+        "fuelConsumption" : 10  
+    },
+
+    {
+        "id" : 2,
+        "type" : "automovil",
+        "brand" : "Toyota Prius",
+        "distance" : 35000,
+        "fuelConsumption" : 5  
+    },
+
+    {
+        "id" : 3,
+        "type" : "automovil",
+        "brand" : "Tesla Model S",
+        "distance" : 12500
+
+    },
+
+    {
+        "id" : 4,
+        "type" : "bicicleta",
+        "brand" : "Vairo",
+        "distance" : 350
+
+    },
+
+    {
+        "id" : 5,
+        "type" : "bicicleta",
+        "brand" : "Raleigh",
+        "distance" : 300
+
+    },
+
+    {
+        "id" : 6,
+        "type" : "motocicleta",
+        "brand" : "Kawasaki Zx6r",
+        "distance" : 3000,
+        "fuelConsumption" : 8
+    },
+
+    {
+        "id" : 7,
+        "type" : "motocicleta",
+        "brand" : "Yamaha R6",
+        "distance" : 5000,
+        "fuelConsumption" : 9
+    },
+
+    {
+        "id" : 8,
+        "type" : "motocicleta",
+        "brand" : "Honda Wave",
+        "distance" : 8000,
+        "fuelConsumption" : 2
+    },
+
+
+    {
+        "id" : 9,
+        "type" : "cuatriciclo",
+        "brand" : "Yamaha Banshee 350",
+        "distance" : 2500,
+        "fuelConsumption" : 6
+    },
+    
+    {
+        "id" : 10,
+        "type" : "cuatriciclo",
+        "brand" : "Yamaha YFZ 450R",
+        "distance" : 1500,
+        "fuelConsumption" : 7
+    },
+
+    {
+        "id" : 11,
+        "type" : "cuatriciclo",
+        "brand" : "Yamaha YFM 700",
+        "distance" : 4000,
+        "fuelConsumption" : 8
+    },
+
+        {
+        "id" : 12,
+        "type" : "avion",
+        "brand" : "Boeing 737",
+        "distance" : 100000,
+        "fuelConsumption" : 300 
+    },
+
+    {
+        "id" : 13,
+        "type" : "avion",
+        "brand" : "Boeing 747",
+        "distance" : 150000,
+        "fuelConsumption" : 450 
+    }
+
+
+]

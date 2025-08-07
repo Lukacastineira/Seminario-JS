@@ -1,0 +1,294 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #222;
+    color: #eee;
+    margin: 20px;
+}
+
+h1, h2, h3, h4 {
+    color: #0f0;
+}
+
+/* Paneles de registro, juego y panel lateral */
+#registro-container,
+#juego,
+#panel-lateral {
+    background-color: #333;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Inputs y selects dentro de registro */
+#registro-container input,
+#registro-container select {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #0f0;
+    background-color: #444;
+    color: #eee;
+}
+
+/* Botones de registro, tirar dado, iniciar juego y acciones */
+#registro-container button,
+#tirarDado,
+.acciones button {
+    padding: 10px 20px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: none;
+    background-color: #0f0;
+    color: #222;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#registro-container button:hover,
+#tirarDado:hover {
+    background-color: #0aff0a;
+    transform: scale(1.10);
+}
+
+#tirarDado:disabled,
+.acciones button:disabled {
+    background-color: #666;
+    cursor: not-allowed;
+}
+
+/* Layout del juego */
+#juego {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /* Para que el layout se ajuste en pantallas pequeñas */
+}
+
+/* Tablero y casillas */
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(5, 80px);
+    grid-auto-rows: 80px;
+    gap: 5px;
+    border: 2px solid #0f0;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #444;
+}
+
+.casilla {
+    width: 80px;
+    height: 80px;
+    border: 1px solid #0a0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #555;
+    color: #ddd;
+    font-weight: bold;
+    font-size: 0.9em;
+    position: relative; /* Para posicionar las fichas */
+}
+
+#entrada,
+#salida {
+    grid-column: span 5; /* Ocupa todo el ancho */
+    text-align: center;
+    background-color: #0a0;
+    color: #fff;
+    font-size: 1.2em;
+    padding: 10px 0;
+}
+
+#entrada { margin-bottom: 5px; }
+#salida  { margin-top: 5px;  }
+
+/* Fichas de jugador */
+.ficha {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: #fff;
+    border: 2px solid #333;
+    box-shadow: 0 0 5px rgba(0,0,0,0.5);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Colores de las fichas */
+.ficha-red    { background-color: #f00; }
+.ficha-blue   { background-color: #00f; }
+.ficha-green  { background-color: #0f0; }
+.ficha-yellow { background-color: #ff0; }
+.ficha-purple { background-color: #800080; }
+.ficha-orange { background-color: #ffa500; }
+
+/* Info del juego */
+#info-juego div {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+#jugadorActual {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#listaJugadoresConectados {
+    margin-top: 20px;
+    border-top: 1px solid #0f0;
+    padding-top: 10px;
+}
+
+#listaJugadores {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#listaJugadores li {
+    padding: 5px 0;
+    border-bottom: 1px dashed #555;
+}
+
+#listaJugadores li:last-child {
+    border-bottom: none;
+}
+
+/* Preguntas */
+#pregunta {
+    margin-top: 20px;
+    border-top: 1px solid #0f0;
+    padding-top: 20px;
+}
+
+#textoPregunta {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+#opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    background-color: #444;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border: 1px solid #0a0;
+}
+
+.opcion:hover {
+    background-color: #555;
+}
+
+.opcion input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #0f0; /* Color del radio button */
+}
+
+.acciones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.acciones button.verde {
+    background-color: #0f0;
+}
+
+.acciones button.verde:hover {
+    background-color: #0aff0a;
+}
+
+.acciones button.rojo {
+    background-color: #f00;
+}
+
+.acciones button.rojo:hover {
+    background-color: #ff0a0a;
+}
+
+/* Toast */
+#toast {
+    visibility: hidden;
+    min-width: 250px;
+    max-width: 80vw;
+    margin-left: -125px;
+    background-color: rgb(92, 215, 11);
+    color: #ffffff;
+    text-align: center;
+    border-radius: 4px;
+    padding: 16px;
+    position: fixed;
+    z-index: 1000;
+    left: 50%;
+    bottom: 30px;
+    font-size: 16px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+#toast.show {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Responsividad básica */
+@media (max-width: 768px) {
+    #juego {
+        flex-direction: column;
+        align-items: center;
+    }
+    #tablero {
+        grid-template-columns: repeat(4, 70px);
+        grid-auto-rows: 70px;
+        width: max-content;
+    }
+    .casilla {
+        width: 70px;
+        height: 70px;
+    }
+    #entrada, #salida {
+        grid-column: span 4;
+    }
+    #panel-lateral {
+        width: 90%;
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    #tablero {
+        grid-template-columns: repeat(3, 60px);
+        grid-auto-rows: 60px;
+    }
+    .casilla {
+        width: 60px;
+        height: 60px;
+        font-size: 0.8em;
+    }
+    #entrada, #salida {
+        grid-column: span 3;
+        font-size: 1em;
+    }
+}

@@ -1,0 +1,26 @@
+Ejercicio 16 
+Este proyecto permite mostrar una imagen específica en pantalla según el número que el usuario ingrese en un campo de texto. Utiliza HTML y JavaScript para lograr una interacción simple pero funcional.
+
+HTML 
+
+Input de texto: Permite al usuario ingresar un número del 1 al 3.
+
+Botón "Mostrar": Al hacer clic, ejecuta la función imagenes() definida en JavaScript.
+
+Imágenes: Hay tres imágenes ocultas por defecto usando style="display: none;". Cada una tiene un id único: imagen-1, imagen-2 e imagen-3.
+
+JavaScript: función Imágenes()
+
+viendo el código me doy cuenta que capaz hubiera sido mejor practica usar "let" en vez de "Var"
+
+Captura del valor: Se toma el número ingresado desde el input con document.getElementById("texto").value.
+
+Ocultar imágenes: Se ocultan las tres imágenes para evitar que se superpongan.
+
+Validación: Si el input está vacío, se muestra un mensaje de alerta pidiendo un número.
+
+Mostrar imagen correspondiente:
+
+Se usa una estructura switch para decidir cuál imagen mostrar según el número ingresado (1, 2 o 3).
+
+Si el número no está entre 1 y 3, se muestra un mensaje de error con alert.
